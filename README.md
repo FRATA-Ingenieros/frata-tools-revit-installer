@@ -10,20 +10,20 @@ La version mas reciente disponible es:
 
 | Version | Fecha de publicacion | Revit compatible | Instalador |
 | --- | --- | --- | --- |
-| `4.7.2` | 19/11/2026 | Revit 2022, 2023, 2024, 2025, 2026, 2027 | [`FrataTools-4.7.2.exe`](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.7.2/FrataTools-4.7.2.exe) |
+| `4.8.0` | 04/12/2026 | Revit 2022, 2023, 2024, 2025, 2026, 2027 | [`FrataTools-4.8.0.exe`](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.8.0/FrataTools-4.8.0.exe) |
 
 ## Como instalar
 
-1. Descargar el instalador: [`FrataTools-4.7.2.exe`](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.7.2/FrataTools-4.7.2.exe)
+1. Descargar el instalador: [`FrataTools-4.8.0.exe`](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.8.0/FrataTools-4.8.0.exe)
 2. Cerrar Autodesk Revit antes de iniciar la instalacion.
-3. Ejecutar el archivo `FrataTools-4.7.2.exe`.
+3. Ejecutar el archivo `FrataTools-4.8.0.exe`.
 4. Seguir los pasos del asistente de instalacion.
 5. Abrir Revit.
 6. Verificar que Frata Tools aparezca en la cinta de herramientas de Revit.
 
 ## Versiones de Revit soportadas
 
-La version `4.7.2` incluye soporte para:
+La version `4.8.0` incluye soporte para:
 
 | Autodesk Revit | Estado |
 | --- | --- |
@@ -38,6 +38,7 @@ La version `4.7.2` incluye soporte para:
 
 | Version | Fecha | Revit soportado | Notas |
 | --- | --- | --- | --- |
+| `4.8.0` | 04/12/2026 | 2022, 2023, 2024, 2025, 2026, 2027 | Version publicada del instalador de Frata Tools. |
 | `4.7.2` | 19/11/2026 | 2022, 2023, 2024, 2025, 2026, 2027 | Version publicada del instalador de Frata Tools. |
 | `4.7.1` | 17/11/2026 | 2022, 2023, 2024, 2025, 2026, 2027 | Version publicada del instalador de Frata Tools. |
 | `4.7.0` | 14/11/2026 | 2022, 2023, 2024, 2025, 2026, 2027 | Version publicada del instalador de Frata Tools. |
@@ -99,7 +100,7 @@ La version `4.7.2` incluye soporte para:
 
 El instalador de la version actual se encuentra en:
 
-👉 **[Descargar FrataTools v4.7.2](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.7.2/FrataTools-4.7.2.exe)**  ·  [Notas de la version](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/tag/v4.7.2)
+👉 **[Descargar FrataTools v4.8.0](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/download/v4.8.0/FrataTools-4.8.0.exe)**  ·  [Notas de la version](https://github.com/FRATA-Ingenieros/frata-tools-revit-installer/releases/tag/v4.8.0)
 
 ## Soporte
 
